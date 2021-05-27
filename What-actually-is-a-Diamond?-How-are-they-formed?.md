@@ -1,0 +1,24 @@
+# What actually is a Diamond?
+A most common question but not well known "What actually is a Diamond?". Mostly we compare celebrities or the most successful person in the world with diamonds and try to praise them for their achievements. But today we are going to learn about real diamonds; the one which is made by natural phenomena by mother nature not by a human being.
+
+Diamond is the hardest known regular substance. It is additionally artificially safe and has the most noteworthy warm conductivity of any characteristic material. These properties make it appropriate for use as a cutting device and for different utilizations where long lasting durability is mandatory. Diamond additionally has unique optical properties like a high file of refraction, high scattering, and inflexible radiance. With the help of these properties diamond became the world's most well-known gemstone and empowered it to be utilized in places where performance and sturdiness are required.
+
+Every time we look at a diamond it glitters and shines holding our eyes locked in its beauty for a while. Diamond is a very uncommon, mineral made out of carbon created by nature. Each and every carbon molecule in a diamond is surrounded by four other carbon particles and associated with them by solid covalent bonds – a chemical bond strongest of all. This basic, uniform, firmly fortified plan yields perhaps the most tough and adaptable substances known.
+
+Since these stone are made out of component named carbon, numerous individuals still believe that it probably framed from coal and the most fun part starts when it is as yet educated in many schools even today - however it isn't accurate!
+
+# How are they formed?
+[How a Diamond Originated?](https://joelvdaniel.blogspot.com/2021/05/a-very-interesting-case-study-how.html)
+Now coming to the second question that is " How are they formed?". These Precious stones which are named diamonds are not local to the Earth's surface. Rather they structure at high temperatures and pressing factors that happen in Earth's mantle around 100 miles beneath the surface of the Earth. A large portion of the diamonds that have been found were conveyed to Earth's surface by profound source known as volcanic emissions. These ejections start in the mantle, and on their way up they remove bits of mantle shake and convey them to Earth's surface without dissolving. These squares from the mantle are known as Xenoliths. They contain Diamonds that were framed at the high temperature and pressing factor states of the mantle. Individuals produce precious stones by mining the stone that contains the xenoliths or by mining and removing the dirt's and silt that framed as the diamonds right away.
+
+A few precious stones are thought to shape in the high-temperature/pressure states of subduction zones or space rock sway locales. Some are conveyed to Earth in shooting stars. No business precious stone mines have been created in stores with these starting points.
+
+Diamonds Used as an Abrasive. Since (precious stones) Diamonds are exceptionally very hard (ten on the Mohs scale), they are frequently utilized as rough. Most modern precious stones are utilized for that reason. Little particles of diamonds are inserted in saw edges, bores, and crushing wheels. These instruments are then utilized for cutting, boring, or crushing hard materials. They may likewise be ground into a fine powder and made into a paste form which is utilized for extremely fine crushing or cleaning.
+
+As ahead of schedule as the sixteenth century, jewel cutters started utilizing little particles of precious stone to cut and clean different jewels. These diamonds are the solitary grating substance that can do that work. Presently, in the 21st century, lasers are utilized to cut numerous precious stones however, few particles of diamonds are as yet utilized for all jewel cleaning.
+
+A deficiency of Diamond abrasives started happening during World War II. During the 1950s, techniques for creating engineered precious stones were found. Before that, the strategies for making engineered precious stones were effective to the point that manufactured jewel abrasives which were more dependably accessible and more affordable than jewel abrasives produced using normal jewels. Today, engineered precious stone abrasives are made in many plants and their expense is under $1 per carat - and they perform similarly just as abrasives produced using regular jewels in modern use.
+
+One more question may be arising in your mind that ["How to test these diamonds?"](https://joelvdaniel.blogspot.com/2021/05/how-to-test-diamond-5-test-to-check.html).
+
+See you soon with a new article till then bye bye & take care..
